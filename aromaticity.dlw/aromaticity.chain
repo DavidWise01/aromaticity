@@ -4,6 +4,6 @@ slug  : aromaticity
 seal  : 9dbf5cc47db2f43e58f83b125a62eeaf18d19c47d559568b8877aa630de74305
 prev  : 980505644729855026e6962e23e4a87358a1a9df90913c88d8e8c0fe12ed0b5e
 link  : 39d1362d7e3c37b424296d681b1128802520409d9efada91459db92dce5400de
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.

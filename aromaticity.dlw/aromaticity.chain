@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 82
 slug  : aromaticity
-seal  : 9dbf5cc47db2f43e58f83b125a62eeaf18d19c47d559568b8877aa630de74305
-prev  : 926ddeb4d4e1e9d432a451e027ca64ba47634840955fca4f405aa2457213dfae
-link  : 93599dcc47e02be99c844cf352e98b5502e7b8860c51f28a4d8eff11e000c477
-head  : f7444724835fd968bd2eac85811f9fa823a18d20a57907b4fade8d96b70b5409
+seal  : 9c9da3ad1a18b3c0aff2712ba14cf880b4700f94ef11f83f0dc7a8d3cdf750f5
+prev  : fceaf8513b8215a963edf1c62b7d7ccea99ab5b5d94f908f96f6ba30a962ff8c
+link  : 275d7b2db99d1e1d3aa25e4c93c3b131782bfc2faebc51a2a3ea598a74524208
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
